@@ -1,0 +1,100 @@
+body{
+    margin: 0;
+    background-color: blanchedalmond;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    word-spacing: 0.3em;
+}
+p{
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 600px;
+    margin: 10px auto;
+    line-height: 1.6;
+
+}
+.card{
+    display:block;
+    
+    width: 380px;
+    height: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: rgb(216, 102, 127);
+    display: block;
+    transitionY: 0.3s;
+    
+    
+    border-radius: 25%;
+    box-shadow: 3px 2px 4px;
+
+    text-align: center;
+    
+}
+
+.class1 {
+    border-radius: 30px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 4px 5px 4px ;
+    width: 300px;
+    
+}
+.class2 {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    box-shadow: 4px 5px 3px;
+    
+
+}
+h4{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+button{
+    border-radius: 20px;
+    width: 100px;
+    height: 60px;
+    
+    background-color: rgb(171, 138, 201);
+    padding: 10px 20px;
+    box-shadow: 4px 3px 3px;
+    cursor: pointer;
+    border: none;
+}
+p:first-letter {
+    font-size: 1.5em;
+}
+button:hover{
+    background-color: rgb(79, 182, 48);
+    transition: 0.3ms;
+    
+    
+}
+.class3{
+    text-align: center;
+}
+.class4{
+    color: white;
+}
+.class5{
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.05);
+}
+.class1:hover{
+    transform: translate(1.05);
+}
+.class1:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
